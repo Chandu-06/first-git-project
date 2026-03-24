@@ -1,0 +1,2 @@
+Critical bug fix applied
+Fixed the broken login issue
